@@ -1,0 +1,26 @@
+### CREATE CONTACT
+POST http://localhost:3000/contacts
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane@byui.edu",
+  "favoriteColor": "Purple",
+  "birthday": "1997-06-12"
+}
+
+### UPDATE CONTACT
+PUT http://localhost:3000/contacts/6968c921949d132aaed152c9
+Content-Type: application/json
+
+{
+  "firstName": "Janet",
+  "lastName": "Doe",
+  "email": "janefdt@byui.edu",
+  "favoriteColor": "Pink",
+  "birthday": "1997-06-12"
+}
+
+### DELETE CONTACT
+DELETE http://localhost:3000/contacts/6968c921949d132aaed152c9
